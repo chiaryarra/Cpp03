@@ -28,7 +28,7 @@ ClapTrap& ClapTrap::operator=(const ClapTrap &copy) {
 }
 
 ClapTrap::~ClapTrap() {
-    std::cout << "ClapTrap" << name << " just got destroyed!" << std::endl;
+    std::cout << "ClapTrap " << name << " just got destroyed!" << std::endl;
 }
 
 void ClapTrap::attack(const std::string& target) {
