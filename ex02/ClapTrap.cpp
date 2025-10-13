@@ -9,7 +9,7 @@ ClapTrap::ClapTrap(std::string name): name(name), hit_points(10), energy_points(
 }
 
 ClapTrap::ClapTrap(const ClapTrap& copy) {
-    std::cout << "Copy constructor called" << std::endl;
+    std::cout << "Copy constructor of ClapTrap called" << std::endl;
     this->name = copy.name;
     this->hit_points = copy.hit_points;
     this->energy_points = copy.energy_points;
@@ -17,7 +17,7 @@ ClapTrap::ClapTrap(const ClapTrap& copy) {
 }
 
 ClapTrap& ClapTrap::operator=(const ClapTrap &copy) {
-    std::cout << "Copy assignement operator called" << std::endl;
+    std::cout << "Copy assignement operator of ClapTrap called" << std::endl;
     if (this != &copy) {
         this->name = copy.name;
         this->hit_points = copy.hit_points;

@@ -15,7 +15,7 @@ ScavTrap::ScavTrap(std::string name) : ClapTrap(name) {
 }
 
 ScavTrap::ScavTrap(const ScavTrap& copy) : ClapTrap(copy) {
-    std::cout << "Copy constructor called" << std::endl;
+    std::cout << "Copy constructor of ScavTrap called" << std::endl;
     if (this != &copy)
     {
         this->name = copy.name;
@@ -26,7 +26,7 @@ ScavTrap::ScavTrap(const ScavTrap& copy) : ClapTrap(copy) {
 }
 
 ScavTrap& ScavTrap::operator=(const ScavTrap& copy) {
-    std::cout << "Copy assignement operator called" << std::endl;
+    std::cout << "Copy assignement operator of ScavTrap called" << std::endl;
     if (this != &copy)
     {
         this->name = copy.name;
