@@ -13,7 +13,7 @@ public:
     FragTrap& operator=(const FragTrap& copy);
 
     void    attack(const std::string& target);
-    void    highFiveGuys();
+    void    highFivesGuys();
 };
 
 #endif

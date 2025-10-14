@@ -1,7 +1,7 @@
 #include "ClapTrap.hpp"
 
 ClapTrap::ClapTrap():name("Default"), hit_points(10), energy_points(10), attack_damage(0) { 
-    std::cout << "Default constructor called" << std::endl;
+    std::cout << "A Default constructor called" << std::endl;
 }
 
 ClapTrap::ClapTrap(std::string name): name(name), hit_points(10), energy_points(10), attack_damage(0) {
@@ -17,7 +17,7 @@ ClapTrap::ClapTrap(const ClapTrap& copy) {
 }
 
 ClapTrap& ClapTrap::operator=(const ClapTrap &copy) {
-    std::cout << "Copy assignement operator of ClapTrap called" << std::endl;
+    std::cout << "Copy assignment operator of ClapTrap called" << std::endl;
     if (this != &copy) {
         this->name = copy.name;
         this->hit_points = copy.hit_points;
