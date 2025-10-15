@@ -14,6 +14,7 @@ class DiamondTrap : public ScavTrap, public FragTrap
 		DiamondTrap(const DiamondTrap& copy);
         ~DiamondTrap();
 		DiamondTrap& operator=(const DiamondTrap& copy);
+		void	attack(const std::string &target);
 		void	whoAmI();
 };
 

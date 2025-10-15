@@ -34,3 +34,11 @@ DiamondTrap& DiamondTrap::operator=(const DiamondTrap& copy) {
 DiamondTrap::~DiamondTrap() {
     std::cout << "Diamond Trap " << name << " just got destroyed!" << std::endl;
 }
+
+void    DiamondTrap::attack(const std::string &target) {
+    ScavTrap::attack(target);
+}
+
+void    DiamondTrap::whoAmI() {
+    std::cout << "My name is " << name << " and my ClapTrap name is " << ClapTrap::name << std::endl;
+}

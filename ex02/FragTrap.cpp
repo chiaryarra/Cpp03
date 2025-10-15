@@ -29,21 +29,6 @@ FragTrap::~FragTrap() {
     std::cout << "FragTrap " << name << " just got destroyed!" << std::endl;
 }
 
-void    FragTrap::attack(const std::string& target) {
-    if (hit_points == 0)
-    {
-        std::cout << "FragTrap " << name << " is dead and can't attack!" << std::endl;
-        return;
-    }
-    if (energy_points == 0)
-    {
-        std::cout << "FragTrap " << name << " dont have enough energy to attack!" << std::endl;
-        return;
-    }
-    energy_points--;
-    std::cout << "FragTrap " << name << " attacked " << target << " and dealt " << attack_damage << " of damage!" << std::endl;
-}
-
 void    FragTrap::highFivesGuys() {
     std::cout << "FragTrap " << name << " is calling for a high five! 🙌" << std::endl;
 }
